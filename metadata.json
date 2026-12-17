@@ -1,0 +1,6 @@
+{
+  "name": "Cây Thông Noel 3D",
+  "description": "Cảnh Giáng sinh 3D tương tác với cây thông, đèn lung linh, hộp quà, ông già Noel cưỡi tuần lộc, nữ hoàng băng giá, thời tiết chuyển động và nhạc nền.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
